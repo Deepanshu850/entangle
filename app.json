@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Entangle",
+    "slug": "entangle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.entangle.mobile",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Entangle needs access to your photos so you can add profile pictures.",
+        "NSCameraUsageDescription": "Entangle needs camera access so you can take profile pictures."
+      }
+    },
+    "android": {
+      "package": "app.entangle.mobile",
+      "permissions": ["CAMERA", "READ_MEDIA_IMAGES"],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
